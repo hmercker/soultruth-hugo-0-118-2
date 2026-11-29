@@ -1,7 +1,7 @@
 ---
 title: "Orion Messages 2025"
 menu_title: ""
-description: "Orion Messages 2025"
+description: "Orion Messages received during 2025"
 date: 2025-10-20 00:00:00+00:00
 draft: false
 hidden: true
@@ -61,5 +61,29 @@ Orion | [Are You Ready to Serve? The Time to Choose is Now](/contemporary-messag
 Orion | [Seek Guidance from God First and Foremost](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-8-16-1-af-orion/) | August 16<sup>th</sup>, 2025
 Orion | [God’s Love is the Greatest Gift in the Universe](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-8-23-1-af-orion/) | August 23<sup>rd</sup>, 2025
 Orion | [Ascend Beyond the Consciousness of the Material Mind](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-8-26-1-af-orion/) | August 26<sup>th</sup>, 2025
+Orion | [You Are the Determining Factor in Your Progress](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-8-30-1-af-orion/) | August 30<sup>th</sup>, 2025
+Orion | [It is Time to Allow Your Soul Gifts to Come Forward](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-9-30-3-af-orion/) | September 30<sup>th</sup>, 2025
+Orion | [There is Much to Do](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-10-4-1-af-orion/) | October 4<sup>th</sup>, 2025
+Orion | [You Must Heal Your Wounds to Move Forward](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-10-7-1-af-orion/) | October 7<sup>th</sup>, 2025
+Orion | [The Timing of Manifestations Will Be Perfect in God’s Plan](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-10-11-2-af-orion/) | October 11<sup>th</sup>, 2025
+Orion | [All that God Has to Give May Be Yours in a Single Moment](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-10-18-1-af-orion/) | October 18<sup>th</sup>, 2025
+Orion | [A Great Leap of Faith Awaits You](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-10-21-2-af-orion/) | October 21<sup>st</sup>, 2025
+Orion | [A Call to Universal Harmony: Awakening to the Law of Divine Love](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-10-24-1-af-orion/) | October 24<sup>th</sup>, 2025
+Orion | [We Are With You as You Climb the Mountain of Truth](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-10-28-2-af-orion/) | October 28<sup>th</sup>, 2025
+Orion | [As You Progress, You Will Walk Comfortably in Both Mind and Soul](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-11-1-1-af-orion/) | November 1<sup>st</sup>, 2025
+Orion | [A Lesson on Achieving Harmony Through Unity](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-11-8-1-af-orion/) | November 8<sup>th</sup>, 2025
+Orion | [This Place is Among Many Centres of Light in God’s Plan](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-11-14-2-af-orion/) | November 14<sup>th</sup>, 2025
+Orion | [Q&A](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-11-15-2-af-orion/) | November 15<sup>th</sup>, 2025
+Orion | [Enact God’s Will in Your Lives](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-11-18-1-af-orion/) | November 18<sup>th</sup>, 2025
+Orion | [Your Progression is Hastened By Faith](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-11-22-2-af-orion/) | November 22<sup>nd</sup>, 2025
+Orion | [Come to Know God’s Will](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-11-29-1-af-orion/) | November 29<sup>th</sup>, 2025
+Orion | [You Are Held in Place by the Efforts of Many](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-12-9-2-af-orion/) | December 9<sup>th</sup>, 2025
+Orion | [Only Growth in Divine Love Can Truly Prepare You for the New World](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-12-13-1-af-orion/) | December 13<sup>th</sup>, 2025
+Orion | [God’s Plan Involves Many Groups and Individuals](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-12-16-1-af-orion/) | December 16<sup>th</sup>, 2025
+Orion | [Expressing Divine Love Through Your Unique Gifts](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-12-19-1-af-orion/) | December 19<sup>th</sup>, 2025
+Orion | [God Hears and Answers Every Sincere Prayer](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-12-19-2-af-orion/) | December 19<sup>th</sup>, 2025
+Orion | [Orion Shares His Fervent Prayers for our Awakening in this Coming Year](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-12-23-1-af-orion/) | December 23<sup>rd</sup>, 2025
+Orion & Jesus | [The Work Will Continue Together](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-11-15-1-af-orion-jesus/) | November 15<sup>th</sup>, 2025
+Orion & Jesus | [Manifestations Will Defy Mindful Expectations](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-11-25-2-af-orion-jesus/) | November 25<sup>th</sup>, 2025
 
 *Go to [top of table](/various/space-people/orion-messages/orion-messages-2025/), or to [Orion's messages by year](/various/space-people/orion-messages/#a).*

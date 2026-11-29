@@ -23,3 +23,4 @@ Christine (a stellar being) | [Being Is Our Religion](/contemporary-messages/mes
 Christine | [We Continue to do All We Can to Help You](/contemporary-messages/messages-sorted-year/messages-2024/we-continue-af-23-sep-2024/) | September 23<sup>rd</sup>, 2024
 Christine | [Many Stellar Friends in the Universe Are Here to Help](/contemporary-messages/messages-sorted-year/messages-2024/many-stellar-friends-are-here-af-24-nov-2024/) | November 24<sup>th</sup>, 2024
 Jenna | [Integration](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-10-16-1-em-jenna/) | October 16<sup>th</sup>, 2025
+George Stokes & Stellar Friend | [Importance of Prayer At This Time](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-6-14-3-em-george-stokes-stellar-friend/) | June 14<sup>th</sup>, 2026

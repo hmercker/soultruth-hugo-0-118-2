@@ -67,3 +67,7 @@ Orion | [Questions and Answers](/contemporary-messages/messages-sorted-year/mess
 Augustine | [Question & Answer State College Retreat](/contemporary-messages/messages-sorted-year/messages-2024/question-and-answer-af-25-sep-2024/) | September 25<sup>th</sup>, 2024
 Orion | [Q&A in Running Springs](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-4-27-4-af-orion/) | April 27<sup>th</sup>, 2025
 Orion | [Questions and Answers](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-11-15-2-af-orion/) | November 15<sup>th</sup>, 2025
+Michael Collier | [Q&A with Michael Collier](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-1-18-1-af-michael-collier/) | January 18<sup>th</sup>, 2026
+Michael Collier | [Q&A with Michael Collier](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-7-3-af-michael-collier/) | September 7<sup>th</sup>, 2026
+Orion | [Q&A with Orion](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-30-1-af-orion/) | September 30<sup>th</sup>, 2026
+Jesus | [Q&A with Jesus](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-21-1-af-jesus/) | November 21<sup>st</sup>, 2026

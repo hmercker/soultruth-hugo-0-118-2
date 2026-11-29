@@ -13,10 +13,7 @@ This table lists all the messages that Jimbeau Walsh has received from spirit up
 
 There is also a separate table that only lists [Yogananda's Messages.](/conversations-yogananda/) That now includes some via Al Fike
  
-
-
-
- Author | Title | Date of Message  
+Author | Title | Date of Message  
 --- | --- | ---  
 Yogananda | [Yogananda says to Jimbeau: We Are Not So Different](/contemporary-messages/messages-sorted-year/messages-2019/we-are-not-so-different-jw-1-apr-2019/) | April 1st, 2019
 Yogananda | [It is Better to be a Fool of God than a King of Men](/contemporary-messages/messages-sorted-year/messages-2019/it-is-better-to-be-a-fool-of-god-jw-6-apr-2019/) | April 6th, 2019

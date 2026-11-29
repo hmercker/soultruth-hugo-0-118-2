@@ -418,5 +418,6 @@ Goliath & Goldie | [The Measure of a Person Lies in Soul and Not Body; Goliath D
 Inayat Khan  | [The Universe is a Song Humming Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-16-1-jw-inayat-khan/) | November 16<sup>th</sup>, 2026
 Paul of Tarsus | [Faith, Hope and Charity](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-20-1-jw-paul-of-tarsus/) | November 20<sup>th</sup>, 2026
 Jesus | [Q&A with Jesus](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-21-1-af-jesus/) | November 21<sup>st</sup>, 2026
+Judas | [The Church without Walls](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-23-1-jw-judas/) | November 23<sup>rd</sup>, 2026
 
 *Go to [top of table](/contemporary-messages/messages-sorted-year/contemporary-channelled-messages-from-year-2026/), or to [contemporary messages by year](/contemporary-messages/#a).*

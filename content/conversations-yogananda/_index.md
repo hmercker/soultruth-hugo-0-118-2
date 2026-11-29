@@ -116,3 +116,27 @@ Yogananda | [The Soul in God’s love](/contemporary-messages/messages-sorted-ye
 Yogananda | [You Are All Holy Ones!](/contemporary-messages/messages-sorted-year/messages-2024/you-are-all-holy-ones-af-13-sep-2024/) | September 13th, 2024
 Yogananda | [Jesus is My Yogi](/contemporary-messages/messages-sorted-year/messages-2024/jesus-is-my-yogi-af-20-sept-2024/) | September 20th, 2024
 Yogananda | [Faith over Fear](/contemporary-messages/messages-sorted-year/messages-2024/faith-over-fear-jw-22-sep-2024/) | September 22nd, 2024
+Yogananda | [Opportunities for Soul Awakening Experiences](/contemporary-messages/messages-sorted-year/messages-2024/en-2024-12-20-2-af-yogananda/) | December 20<sup>th</sup>, 2024
+Yogananda | [The Ways of the World and The Way of Divine Love](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-3-3-1-jw-yogananda/) | March 3<sup>rd</sup>, 2025
+Yogananda | [God serves those who serve God](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-3-17-2-jw-yogananda/) | March 17<sup>th</sup>, 2025
+Yogananda | [Divine Love Yoga](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-4-14-1-jw-yogananda/) | April 14<sup>th</sup>, 2025
+Yogananda | [Peace](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-5-19-1-jw-yogananda/) | May 19<sup>th</sup>, 2025
+Yogananda | [Guidance is given in Faith](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-6-5-2-jw-yogananda/) | June 5<sup>th</sup>, 2025
+Yogananda | [Introduces Himself to a Long-Time Follower and Changes He’s Made in Spirit](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-6-24-2-af-yogananda/) | June 24<sup>th</sup>, 2025
+Yogananda | [The Yoga of Love](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-7-8-3-af-yogananda/) | July 8<sup>th</sup>, 2025
+Yogananda | [The Yogas of Love](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-9-13-1-jw-yogananda/) | September 13<sup>th</sup>, 2025
+Yogananda | [Lifting the Veil Between Our Two Worlds](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-9-30-2-af-yogananda/) | September 30<sup>th</sup>, 2025
+Yogananda | [Soul Condition vs Human Condition](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-10-12-2-mc-yogananda/) | October 12<sup>th</sup>, 2025
+Yogananda & Care Darby Walsh | [May your Guidance by Celestial rather than Terrestrial](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-9-21-1-jw-yogananda-care-darby-walsh/) | September 21<sup>st</sup>, 2025
+Yogananda & Francis of Assisi | [Desire and Soul Perception](/contemporary-messages/messages-sorted-year/messages-2025/en-2025-5-5-1-jw-yogananda-francis-of-assisi/) | May 5<sup>th</sup>, 2025
+Yogananda | [Spiritual Magnetism](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-1-12-1-jw-yogananda/) | January 12<sup>th</sup>, 2026
+Yogananda | [Soul Clarity](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-3-16-1-jw-yogananda/) | March 16<sup>th</sup>, 2026
+Yogananda | [The Now of God’s Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-4-6-1-jw-yogananda/) | April 6<sup>th</sup>, 2026
+Yogananda | [A Change of Heart](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-4-25-1-jw-yogananda/) | April 25<sup>th</sup>, 2026
+Yogananda | [Purveyors of Light in a World of Chaos](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-5-15-1-af-yogananda/) | May 15<sup>th</sup>, 2026
+Yogananda | [The Winged Joy](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-5-18-1-jw-yogananda/) | May 18<sup>th</sup>, 2026
+Yogananda | [Allow Things of the Soul to be What Stimulates You](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-5-31-1-mc-yogananda/) | May 31<sup>st</sup>, 2026
+Yogananda | [The Gunas and Beyond](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-3-1-jw-yogananda/) | August 3<sup>rd</sup>, 2026
+Yogananda | [We do not wish you to attach your Prayer Offerings to any Religion](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-14-1-jw-yogananda/) | October 14<sup>th</sup>, 2026
+Yogananda | [Real Peace Beyond Fear](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-16-2-jw-yogananda/) | October 16<sup>th</sup>, 2026
+Yogananda | [Real Peace beyond Fear](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-19-1-jw-yogananda/) | October 19<sup>th</sup>, 2026
