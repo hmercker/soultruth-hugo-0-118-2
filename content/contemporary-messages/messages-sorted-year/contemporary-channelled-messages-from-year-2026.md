@@ -252,6 +252,7 @@ James | [Your Primary Purpose is to Receive Divine Love and Come Home to God](/c
 Orion | [Acknowledge the Power of God’s Blessings Upon You](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-6-13-1-af-orion/) | June 13<sup>th</sup>, 2026
 Jesus | [With Your Efforts and Commitments, God Will Bring to You the Hungering Souls](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-6-14-1-af-jesus/) | June 14<sup>th</sup>, 2026
 Luke | [Seek From Your Soul to Know God's Truths](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-6-14-2-mc-luke/) | June 14<sup>th</sup>, 2026
+George Stokes & Stellar Friend | [Importance of Prayer At This Time](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-6-14-3-em-george-stokes-stellar-friend/) | June 14<sup>th</sup>, 2026
 Lao Tzu | [The Way that is Spoken is not the Eternal Way](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-6-15-1-jw-lao-tzu/) | June 15<sup>th</sup>, 2026
 Daniel | [We Work Together](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-6-15-2-em-daniel/) | June 15<sup>th</sup>, 2026
 Orion | [Take the Leap and We Will Be Waiting for You on the Other Side](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-6-16-1-af-orion/) | June 16<sup>th</sup>, 2026
@@ -295,6 +296,7 @@ Bartholomew | [Pray For the Seekers](/contemporary-messages/messages-sorted-year
 Judas | [Spiritual Joy is obtained in Grace](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-7-20-1-jw-judas/) | July 20<sup>th</sup>, 2026
 Augustine | [Do Not Hide from Your Feelings; Rather, God to Replace Disharmony with His Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-7-21-1-af-augustine/) | July 21<sup>st</sup>, 2026
 Keea Atta Kem | [God Uses Every Opportunity to Bless Others](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-7-21-2-af-keea-atta-kem/) | July 21<sup>st</sup>, 2026
+Jesus | [Communion with God](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-7-23-1-em-jesus/) | July 23<sup>rd</sup>, 2026
 Charlie Chaplin | [Present to the World the Love of God in a Way that resonates beyond Religion](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-7-24-1-jw-charlie-chaplin/) | July 24<sup>th</sup>, 2026
 Eileen Caddy | [Earth Changes and Aloneness in Community](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-7-27-1-jw-eileen-caddy/) | July 27<sup>th</sup>, 2026
 Orion | [You Are Each Crucial to the Transformation Process](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-1-1-af-orion/) | August 1<sup>st</sup>, 2026
@@ -315,6 +317,7 @@ Orion | [Wondrous Things Will Come About Once You Are Completely Attuned to the 
 Aaron | [The Key to Healing Humanity Is Divine Love and Not Human Endeavour](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-14-2-af-aaron/) | August 14<sup>th</sup>, 2026
 Jesus | [Beloved Instruments of God: Walking in Love and Service](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-16-1-af-jesus/) | August 16<sup>th</sup>, 2026
 Goldie | [Boundless Joy, Boundless Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-16-2-mc-goldie/) | August 16<sup>th</sup>, 2026
+Michael & Jospeh | [Protection; God’s Will Guidance](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-17-2-em-michael-jospeh/) | August 17<sup>th</sup>, 2026
 Judas | [Free Will and God’s Will](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-17-1-jw-judas/) | August 17<sup>th</sup>, 2026
 Orion | [You Have Tremendous Support Behind You](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-18-1-af-orion/) | August 18<sup>th</sup>, 2026
 Mary | [Faith, Service and the Blessings of Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-18-2-af-mary/) | August 18<sup>th</sup>, 2026
@@ -323,12 +326,18 @@ Orion | [A Lesson on the Three Minds: Material, Spirit and Soul](/contemporary-m
 Jesus | [Be Ready and Prepared for the Imminent Shift in Humanity's Reality](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-23-1-af-jesus/) | August 23<sup>rd</sup>, 2026
 Melvina | [The Influence Our Path Has Upon Our Loved Ones in Spirit](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-23-2-mc-melvina/) | August 23<sup>rd</sup>, 2026
 Care Darby Walsh | [A Prayer from Care](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-24-1-jw-care-darby-walsh/) | August 24<sup>th</sup>, 2026
+Joan of Arc | [Earth Changes Mean a Better Condition on Earth](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-24-2-em-joan-of-arc/) | August 24<sup>th</sup>, 2026
 Lao Tzu | [A Lesson on the Wisdom of the Soul ](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-25-1-af-lao-tzu/) | August 25<sup>th</sup>, 2026
 Jesus | [It is Time to Step Forward in Divine Service](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-28-1-af-jesus/) | August 28<sup>th</sup>, 2026
+Moses | [Each of You Has Work to Do](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-28-2-af-moses/) | August 28<sup>th</sup>, 2026
+George Stokes | [Steps for a More Healthful Environment For the Divine Love Children](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-29-1-em-george-stokes/) | August 29<sup>th</sup>, 2026
 Orion | [The Process of Soul Cleansing and the Potential for Purification While on Earth](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-29-2-af-orion/) | August 29<sup>th</sup>, 2026
 Jesus | [From Mindful Confusion to Soul Wisdom](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-30-1-af-jesus/) | August 30<sup>th</sup>, 2026
+Mary | [True Children of God](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-30-2-em-mary/) | August 30<sup>th</sup>, 2026
+Mark | [Take Time Throughout Your Day to Reach Up to God](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-31-1-em-mark/) | August 31<sup>st</sup>, 2026
 Jesus | [Obstructions of the Spirit and Soul](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-31-2-af-jesus/) | August 31<sup>st</sup>, 2026
 Augustine | [You Each Add a Dimension that None Other Brings When You Pray Together](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-31-3-af-augustine/) | August 31<sup>st</sup>, 2026
+George Stokes | [The Blessing of Jeanne](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-31-4-em-george-stokes/) | August 31<sup>st</sup>, 2026
 Judas | [Go to God for Those who don’t go to God](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-31-5-jw-judas/) | August 31<sup>st</sup>, 2026
 Mary | [All Things Start and End With God](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-1-1-af-mary/) | September 1<sup>st</sup>, 2026
 Augustine | [You Must Take Heed of Our Warnings and Prepare for the Storm of Change](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-1-3-af-augustine/) | September 1<sup>st</sup>, 2026
@@ -390,14 +399,24 @@ Augustine | [Do Not Wait to Ignite Your Instrumentality; Progression Comes With 
 Jesus | [Love Without Judgment](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-25-1-af-jesus/) | October 25<sup>th</sup>, 2026
 David | [Songwriters: Keep a song in your Heart](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-25-3-jw-david/) | October 25<sup>th</sup>, 2026
 Francis of Assisi | [The Seventh Sense and Prayer](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-26-1-jw-francis-of-assisi/) | October 26<sup>th</sup>, 2026
+Orion | [Be Conscious of What Distracts You](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-27-1-af-orion/) | October 27<sup>th</sup>, 2026
 Alec Gaunt | [Alec Gaunt Describes His Ministry on Earth and Encourages Us to be Bold In Service](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-27-2-af-alec-gaunt/) | October 27<sup>th</sup>, 2026
 Daniel Samuels | [Halloween, All Hallows, All Souls](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-28-1-jw-daniel-samuels/) | October 28<sup>th</sup>, 2026
 Jesus | [Perceptions and Insights Naturally Come With Soul Development](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-30-1-af-jesus/) | October 30<sup>th</sup>, 2026
+Orion | [You Have Immense Support as You Navigate and Struggle Through This Difficult World ](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-31-1-af-orion/) | October 31<sup>st</sup>, 2026
+Keea Atta Kem | [The Feeling of Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-1-1-mc-keea-atta-kem/) | November 1<sup>st</sup>, 2026
 Jesus | [Be Living Examples of the Truth that You Know](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-1-2-af-jesus/) | November 1<sup>st</sup>, 2026
 Judas | [All Souls’ day](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-2-1-jw-judas/) | November 2<sup>nd</sup>, 2026
 Orion | [It Is Time to Gather Humanity Around You and Abandon the Fears of the Mind](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-3-1-af-orion/) | November 3<sup>rd</sup>, 2026
 Ariel | [The Joy of a Soul in Love with God](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-3-2-af-ariel/) | November 3<sup>rd</sup>, 2026
 Luke | [Peace](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-4-1-jw-luke/) | November 4<sup>th</sup>, 2026
+Seretta Kem | [Your Progression in Love is Reflected in the Creatures and Elements of the World Around You](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-6-1-af-seretta-kem/) | November 6<sup>th</sup>, 2026
+Jesus | [The Time Is Now to Be God's Channels of Love and Light in the World](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-8-1-af-jesus/) | November 8<sup>th</sup>, 2026
 Care Darby Walsh | [Is it any Wonder?](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-9-1-jw-care-darby-walsh/) | November 9<sup>th</sup>, 2026
+Orion | [The Similarities Between Life on Earth and Life on Other Planets and How Orion's People Will Assist in the Transformation](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-10-1-af-orion/) | November 10<sup>th</sup>, 2026
+Goliath & Goldie | [The Measure of a Person Lies in Soul and Not Body; Goliath Describes His Journey and Goldie Comes to Affirm ](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-10-2-af-goliath-goldie/) | November 10<sup>th</sup>, 2026
+Inayat Khan  | [The Universe is a Song Humming Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-16-1-jw-inayat-khan/) | November 16<sup>th</sup>, 2026
+Paul of Tarsus | [Faith, Hope and Charity](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-20-1-jw-paul-of-tarsus/) | November 20<sup>th</sup>, 2026
+Jesus | [Q&A with Jesus](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-21-1-af-jesus/) | November 21<sup>st</sup>, 2026
 
 *Go to [top of table](/contemporary-messages/messages-sorted-year/contemporary-channelled-messages-from-year-2026/), or to [contemporary messages by year](/contemporary-messages/#a).*
