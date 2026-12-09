@@ -411,13 +411,22 @@ Orion | [It Is Time to Gather Humanity Around You and Abandon the Fears of the M
 Ariel | [The Joy of a Soul in Love with God](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-3-2-af-ariel/) | November 3<sup>rd</sup>, 2026
 Luke | [Peace](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-4-1-jw-luke/) | November 4<sup>th</sup>, 2026
 Seretta Kem | [Your Progression in Love is Reflected in the Creatures and Elements of the World Around You](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-6-1-af-seretta-kem/) | November 6<sup>th</sup>, 2026
+Orion | [Remove the Mask You Wear to Protect Yourself from the World](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-7-1-af-orion/) | November 7<sup>th</sup>, 2026
 Jesus | [The Time Is Now to Be God's Channels of Love and Light in the World](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-8-1-af-jesus/) | November 8<sup>th</sup>, 2026
 Care Darby Walsh | [Is it any Wonder?](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-9-1-jw-care-darby-walsh/) | November 9<sup>th</sup>, 2026
 Orion | [The Similarities Between Life on Earth and Life on Other Planets and How Orion's People Will Assist in the Transformation](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-10-1-af-orion/) | November 10<sup>th</sup>, 2026
 Goliath & Goldie | [The Measure of a Person Lies in Soul and Not Body; Goliath Describes His Journey and Goldie Comes to Affirm ](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-10-2-af-goliath-goldie/) | November 10<sup>th</sup>, 2026
+Keea Atta Kem | [God and the Angels Uphold You as Your Soul Awakens to Eternal Joy](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-13-1-af-keea-atta-kem/) | November 13<sup>th</sup>, 2026
+Orion | [Accept the Inner Revolution that is Coming through God’s Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-14-1-af-orion/) | November 14<sup>th</sup>, 2026
+Jesus | [Jesus Returns to the FUSC to Call Souls into Awakening](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-15-1-af-jesus/) | November 15<sup>th</sup>, 2026
 Inayat Khan  | [The Universe is a Song Humming Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-16-1-jw-inayat-khan/) | November 16<sup>th</sup>, 2026
+John the Beloved | [Do Not Underestimate the Extent of Your Instrumentality](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-17-1-af-john-the-beloved/) | November 17<sup>th</sup>, 2026
+Jesus | [I Will Be With You For the Duration of Your Time Together](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-19-1-af-jesus/) | November 19<sup>th</sup>, 2026
 Paul of Tarsus | [Faith, Hope and Charity](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-20-1-jw-paul-of-tarsus/) | November 20<sup>th</sup>, 2026
 Jesus | [Q&A with Jesus](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-21-1-af-jesus/) | November 21<sup>st</sup>, 2026
+Mary | [Hand in Hand: Faith, Humility and Divine Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-22-1-mc-mary/) | November 22<sup>nd</sup>, 2026
 Judas | [The Church without Walls](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-23-1-jw-judas/) | November 23<sup>rd</sup>, 2026
+Yogananda & Francis of Assisi | [God is nearer than your next Breath](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-30-1-jw-yogananda-francis-of-assisi/) | November 30<sup>th</sup>, 2026
+Luke | [God's Time](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-12-2-1-jw-luke/) | December 2<sup>nd</sup>, 2026
 
 *Go to [top of table](/contemporary-messages/messages-sorted-year/contemporary-channelled-messages-from-year-2026/), or to [contemporary messages by year](/contemporary-messages/#a).*
