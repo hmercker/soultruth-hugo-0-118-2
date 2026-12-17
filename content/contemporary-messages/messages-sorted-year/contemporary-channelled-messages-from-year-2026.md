@@ -340,28 +340,45 @@ Augustine | [You Each Add a Dimension that None Other Brings When You Pray Toget
 George Stokes | [The Blessing of Jeanne](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-31-4-em-george-stokes/) | August 31<sup>st</sup>, 2026
 Judas | [Go to God for Those who don’t go to God](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-8-31-5-jw-judas/) | August 31<sup>st</sup>, 2026
 Mary | [All Things Start and End With God](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-1-1-af-mary/) | September 1<sup>st</sup>, 2026
+Timothy | [We Will Walk With You](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-1-2-em-timothy/) | September 1<sup>st</sup>, 2026
 Augustine | [You Must Take Heed of Our Warnings and Prepare for the Storm of Change](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-1-3-af-augustine/) | September 1<sup>st</sup>, 2026
+Joan of Arc | [Pray MORE!!](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-1-4-em-joan-of-arc/) | September 1<sup>st</sup>, 2026
 Jesus | [Though We Start with the Physical, Many are Blessed in Spirit ](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-2-1-af-jesus/) | September 2<sup>nd</sup>, 2026
+Michael Collier | [Many Souls in the UK are Ready to Move On](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-2-2-em-michael-collier/) | September 2<sup>nd</sup>, 2026
+Moses | [Come to the Realization of Who and What You Are](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-2-3-em-moses/) | September 2<sup>nd</sup>, 2026
+George Stokes & Stellar Friend | [Interplanetary Appreciation](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-3-1-em-george-stokes-stellar-friend/) | September 3<sup>rd</sup>, 2026
+Michael Collier | [Assisting in the UK Retreat](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-3-2-em-michael-collier/) | September 3<sup>rd</sup>, 2026
 Judas | [Lifting everyone in the Spiritual Collective of Divine Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-4-1-jw-judas/) | September 4<sup>th</sup>, 2026
+Barbara Davies | [The Future Earth](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-4-2-em-barbara-davies/) | September 4<sup>th</sup>, 2026
 Keea Atta Kem | [The Angels' Hope for Us From the Bassingham Retreat](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-4-3-mc-keea-atta-kem/) | September 4<sup>th</sup>, 2026
 Queen Victoria | [Queen Victoria Describes Her Journey in Spirit and Shares Her Hopes For God’s Truth to be Shared](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-4-4-af-queen-victoria/) | September 4<sup>th</sup>, 2026
 Jesus | [Allow Your Soul Desires for God to Shine Forth ](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-5-1-af-jesus/) | September 5<sup>th</sup>, 2026
+Orion | [Fluidity in Progression](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-5-2-em-orion/) | September 5<sup>th</sup>, 2026
+Aaron | [Serving the Highest Authority](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-6-1-em-aaron/) | September 6<sup>th</sup>, 2026
 Jesus | [Soulful Ministry is Accomplished Through the Sharing of Your Experiences and Making Personal Connections](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-6-2-af-jesus/) | September 6<sup>th</sup>, 2026
+Rebecca | [Soulful Decision-Making](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-6-3-em-rebecca/) | September 6<sup>th</sup>, 2026
 Inayat Khan  | [Listen with your Soul](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-7-1-jw-inayat-khan/) | September 7<sup>th</sup>, 2026
 Augustine | [This is a Path that Encompasses Everything and There is Nothing Higher](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-7-2-mc-augustine/) | September 7<sup>th</sup>, 2026
 Michael Collier | [Q & A with Michael Collier](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-7-3-af-michael-collier/) | September 7<sup>th</sup>, 2026
+Stephen | [You Have the Tools to Help Your Brothers and Sisters](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-7-4-em-stephen/) | September 7<sup>th</sup>, 2026
+Marge & Marty Ketterman | [Trust and Fun on This Path](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-8-1-em-marge-marty-ketterman/) | September 8<sup>th</sup>, 2026
 Confucius | [Love is the Answer](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-8-3-af-confucius/) | September 8<sup>th</sup>, 2026
 Andrew | [It Is in Service that Fulfillment Comes](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-9-1-af-andrew/) | September 9<sup>th</sup>, 2026
 Mary | [When You Find Yourself Out of Balance, Take a Moment to Return to the Peace of the Soul ](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-9-2-mc-mary/) | September 9<sup>th</sup>, 2026
 Luke | [Healing](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-10-1-jw-luke/) | September 10<sup>th</sup>, 2026
 Michael Collier & Jesus | [After this Period of Respite, It is Time for the Work to Begin](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-10-2-af-michael-collier-jesus/) | September 10<sup>th</sup>, 2026
+Mary | [What Is Meant By, "Be As Little Children"](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-10-3-em-mary/) | September 10<sup>th</sup>, 2026
 Jesus | [Jesus Opens the Harrow Retreat](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-11-1-af-jesus/) | September 11<sup>th</sup>, 2026
+Joseph | [Access to Divine Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-11-2-em-joseph/) | September 11<sup>th</sup>, 2026
 Estelle Roberts | [Ground Yourself in God Before Entering Spirit](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-12-1-af-estelle-roberts/) | September 12<sup>th</sup>, 2026
 Mary | [Allow This Living Substance of Divine Love to Transform You](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-12-2-mc-mary/) | September 12<sup>th</sup>, 2026
 Arthur Conan Doyle | [Soul Detectives](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-13-1-jw-arthur-conan-doyle/) | September 13<sup>th</sup>, 2026
+Andrew | [Allow Your Love to Shine](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-13-2-em-andrew/) | September 13<sup>th</sup>, 2026
 Estelle Roberts | [Divine Love is Everything You Need and so Much More](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-13-3-af-estelle-roberts/) | September 13<sup>th</sup>, 2026
+Paul | [Speaking Truth](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-13-5-em-paul/) | September 13<sup>th</sup>, 2026
 George Vale Owen | [It is Time for the Spiritualist Churches to rise up in God’s Love ](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-14-1-jw-george-vale-owen/) | September 14<sup>th</sup>, 2026
 Mary | [Mary Introduces Herself as a Caretaker of Wimbledon Spiritualist Church](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-14-2-mc-mary/) | September 14<sup>th</sup>, 2026
+Moses | [Circles of Light Help Spirits to Move Forward](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-14-3-em-moses/) | September 14<sup>th</sup>, 2026
 Mylora | [The Seed of God’s Love Has Been Planted; Continue to Nurture It](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-14-4-af-mylora/) | September 14<sup>th</sup>, 2026
 Ruth of Wimbledon | [This Church Will Be Maintained in Light and Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-14-5-af-ruth-of-wimbledon/) | September 14<sup>th</sup>, 2026
 Martha | [Martha Counsels Harrow Spiritualist Church Volunteers and Members](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-16-1-af-martha/) | September 16<sup>th</sup>, 2026
@@ -370,6 +387,7 @@ Andrew | [The More You Can Resist the Human Conditions of the World, the More th
 Estelle Roberts | [Explore Higher Truths Beyond Psychic Knowledge](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-19-1-af-estelle-roberts/) | September 19<sup>th</sup>, 2026
 Jesus | [This Great Truth is the Road to At-Onement With God](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-19-2-af-jesus/) | September 19<sup>th</sup>, 2026
 Keea Atta Kem | [If You Allow This Love to Work Upon You, It Will Bring Harmony and Wholeness](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-19-3-mc-keea-atta-kem/) | September 19<sup>th</sup>, 2026
+John Hughes & John the Baptist | [The Next Step](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-24-1-em-john-hughes-john-the-baptist/) | September 24<sup>th</sup>, 2026
 Jesus | [Your Gathering Here is Divinely Blessed; Jesus Opens State College Retreat](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-28-1-af-jesus/) | September 28<sup>th</sup>, 2026
 Confucius | [Awakening and Transformation Come With Practice, Application, Prayer and Dedication](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-28-2-af-confucius/) | September 28<sup>th</sup>, 2026
 Keea Atta Kem | [God’s Will is Not a Mystery, But It is Something You Must Truly Desire to Know](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-9-28-3-mc-keea-atta-kem/) | September 28<sup>th</sup>, 2026
@@ -381,15 +399,19 @@ Orion | [When Changes Come, You Will Be Able to Rely on Interconnectivity Throug
 Jesus | [The Abundant Grace and Blessings of God](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-4-1-af-jesus/) | October 4<sup>th</sup>, 2026
 Care Darby Walsh | [Allowing your Soul, your Life, to be changed](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-5-1-jw-care-darby-walsh/) | October 5<sup>th</sup>, 2026
 Barbara Davies | [Barbara Describes How She Pushed Herself to be God’s Instrument in the World and Asks Us to Consider Our Own Instrumentality](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-6-1-af-barbara-davies/) | October 6<sup>th</sup>, 2026
+Timothy | [A Purposeful Gift to Share](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-6-2-em-timothy/) | October 6<sup>th</sup>, 2026
+John Hughes | [Attaining the Goal of Progression](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-8-3-em-john-hughes/) | October 8<sup>th</sup>, 2026
 Judas & Luke | [In-Person DL Prayer Circles](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-9-1-jw-judas-luke/) | October 9<sup>th</sup>, 2026
 Aaron | [The Power of Free Will and the Awakening of the Soul](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-9-1-af-aaron/) | October 9<sup>th</sup>, 2026
 Augustine | [You Must Relinquish Your Need for Control and Align Yourself with God’s Will](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-10-1-af-augustine/) | October 10<sup>th</sup>, 2026
 Jesus | [Bringing the Living Waters of Divine Love to Humanity](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-11-1-af-jesus/) | October 11<sup>th</sup>, 2026
 Clare of Assisi | [Silence is Golden](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-12-1-jw-clare-of-assisi/) | October 12<sup>th</sup>, 2026
+John the Baptist | [Relationship with God is a Two-Way Street](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-12-2-em-john-the-baptist/) | October 12<sup>th</sup>, 2026
 Daniel | [Do Not Complicate the Simplicity of God’s Love and Truth](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-13-1-af-daniel/) | October 13<sup>th</sup>, 2026
 Orion | [As You Are Less Distracted by the Material World, the Flower of Your Soul Will Bloom](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-13-2-af-orion/) | October 13<sup>th</sup>, 2026
 Yogananda | [We do not wish you to attach your Prayer Offerings to any Religion](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-14-1-jw-yogananda/) | October 14<sup>th</sup>, 2026
 Jesus | [Striding Forward Together: Fulfilling God's Plan](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-15-1-af-jesus/) | October 15<sup>th</sup>, 2026
+James | [Walking in Truth](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-15-2-em-james/) | October 15<sup>th</sup>, 2026
 Matthew | [The Gift of the Present: A Lesson on the Perception of Time and Consciousness](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-16-1-af-matthew/) | October 16<sup>th</sup>, 2026
 Mary | [The Clouds Are Parting and the Warmth of God’s Soul Shall Shine Upon the World](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-18-1-af-mary/) | October 18<sup>th</sup>, 2026
 Yogananda | [Real Peace beyond Fear](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-10-19-1-jw-yogananda/) | October 19<sup>th</sup>, 2026
@@ -416,17 +438,28 @@ Jesus | [The Time Is Now to Be God's Channels of Love and Light in the World](/c
 Care Darby Walsh | [Is it any Wonder?](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-9-1-jw-care-darby-walsh/) | November 9<sup>th</sup>, 2026
 Orion | [The Similarities Between Life on Earth and Life on Other Planets and How Orion's People Will Assist in the Transformation](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-10-1-af-orion/) | November 10<sup>th</sup>, 2026
 Goliath & Goldie | [The Measure of a Person Lies in Soul and Not Body; Goliath Describes His Journey and Goldie Comes to Affirm ](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-10-2-af-goliath-goldie/) | November 10<sup>th</sup>, 2026
+Andrew & Mark | [Progression in Spirit and the simple Truth beyond Dogma](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-11-1-jw-andrew-mark/) | November 11<sup>th</sup>, 2026
 Keea Atta Kem | [God and the Angels Uphold You as Your Soul Awakens to Eternal Joy](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-13-1-af-keea-atta-kem/) | November 13<sup>th</sup>, 2026
 Orion | [Accept the Inner Revolution that is Coming through God’s Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-14-1-af-orion/) | November 14<sup>th</sup>, 2026
 Jesus | [Jesus Returns to the FUSC to Call Souls into Awakening](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-15-1-af-jesus/) | November 15<sup>th</sup>, 2026
 Inayat Khan  | [The Universe is a Song Humming Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-16-1-jw-inayat-khan/) | November 16<sup>th</sup>, 2026
 John the Beloved | [Do Not Underestimate the Extent of Your Instrumentality](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-17-1-af-john-the-beloved/) | November 17<sup>th</sup>, 2026
+Orion | [An Integration of Mind and Soul is Approaching](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-17-2-af-orion/) | November 17<sup>th</sup>, 2026
 Jesus | [I Will Be With You For the Duration of Your Time Together](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-19-1-af-jesus/) | November 19<sup>th</sup>, 2026
 Paul of Tarsus | [Faith, Hope and Charity](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-20-1-jw-paul-of-tarsus/) | November 20<sup>th</sup>, 2026
+Jesus | [May the Unity of Your Desires and Efforts Rise Into Heaven and Bring Its Blessings](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-20-2-af-jesus/) | November 20<sup>th</sup>, 2026
 Jesus | [Q&A with Jesus](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-21-1-af-jesus/) | November 21<sup>st</sup>, 2026
+Jesus | [This Truth is Expressed Not Through Words But In Your Example](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-21-2-af-jesus/) | November 21<sup>st</sup>, 2026
 Mary | [Hand in Hand: Faith, Humility and Divine Love](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-22-1-mc-mary/) | November 22<sup>nd</sup>, 2026
+Barbara Davies | [Each of you is the Conduit by which the Angels may bless others; Barbara closes Sechelt Retreat](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-22-2-af-barbara-davies/) | November 22<sup>nd</sup>, 2026
 Judas | [The Church without Walls](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-23-1-jw-judas/) | November 23<sup>rd</sup>, 2026
+Orion | [The World waits for your Service ](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-24-1-af-orion/) | November 24<sup>th</sup>, 2026
+Augustine | [Step beyond the Barriers of your Mind and take the Leap](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-28-1-af-augustine/) | November 28<sup>th</sup>, 2026
 Yogananda & Francis of Assisi | [God is nearer than your next Breath](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-11-30-1-jw-yogananda-francis-of-assisi/) | November 30<sup>th</sup>, 2026
 Luke | [God's Time](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-12-2-1-jw-luke/) | December 2<sup>nd</sup>, 2026
+Jesus & Isaiah | [Many will join you in this Ccming Year; do not hesitate as the Onrush of God's Will carries you forward](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-12-4-1-af-jesus-isaiah/) | December 4<sup>th</sup>, 2026
+Care Darby Walsh | [Receiving Guidance and The Perfect Outcome](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-12-7-1-jw-care-darby-walsh/) | December 7<sup>th</sup>, 2026
+Keea Atta Kem | [Express yourself Creatively and Authentically](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-12-8-1-af-keea-atta-kem/) | December 8<sup>th</sup>, 2026
+Orion | [Your Alignment With God Attracts Help and Will Bring Peace to Others in These Times of Transition](/contemporary-messages/messages-sorted-year/messages-2026/en-2026-12-11-1-af-orion/) | December 11<sup>th</sup>, 2026
 
 *Go to [top of table](/contemporary-messages/messages-sorted-year/contemporary-channelled-messages-from-year-2026/), or to [contemporary messages by year](/contemporary-messages/#a).*
